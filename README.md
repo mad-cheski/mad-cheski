@@ -15,14 +15,21 @@ Backend development · Linux internals · Networking
 
 ### About
 
-Backend developer focused on building reliable, high-performance systems for critical infrastructure.
+I'm a backend developer focused on critical infrastructure. I like tracing the path of a packet through Linux, from the network interface to the application.
 
-Previously co-founder and CTO of a cloud infrastructure company.
+I co-founded a cloud infrastructure company and served as its CTO.
 
 ### Selected projects
 
-| Project | Description | Tools |
-| :--- | :--- | :--- |
-| [cloud-images](https://github.com/mad-cheski/cloud-images) | Automated Linux image builds for my Proxmox homelab | Shell, Cloud-Init |
-| [xdp-dev](https://github.com/mad-cheski/xdp-dev) | Early packet filtering experiments and notes | C, eBPF |
-| [sampquery-ts](https://github.com/mad-cheski/sampquery-ts) | A library for querying SA-MP game servers | TypeScript |
+**[Skarn](https://github.com/mad-cheski/skarn)** · Rust, C, eBPF
+
+A terminal monitor that shows which processes and connections are using bandwidth on Linux. It counts packets in the kernel with eBPF and reads the counters once a second.
+
+**[Netlibrary](https://netlibrary.mad-cheski.net/)** · SvelteKit, TypeScript · [Source](https://github.com/mad-cheski/netlibrary)
+
+An interactive guide to internet protocols in English and [Brazilian Portuguese](https://netlibrary.mad-cheski.net/pt-br). Explore a ping packet field by field or step through a [TCP handshake](https://netlibrary.mad-cheski.net/pt-br/protocols/tcp) with references to the original RFCs.
+
+### More projects
+
+- **[cloud-images](https://github.com/mad-cheski/cloud-images)** — Automated QCOW2 image builds for my Proxmox homelab.
+- **[sampquery-ts](https://github.com/mad-cheski/sampquery-ts)** — A TypeScript library for querying SA-MP game servers.
